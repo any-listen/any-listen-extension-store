@@ -43,5 +43,6 @@
   "download_url": "https://github.com/any-listen/any-listen-extension-lx-list-transform/releases/download/v0.1.3/lx-list-transform_v0.1.3.alix",
   "sha256": "e276b086d1fc847e8bf3985e502c99c2f6a17b516ec0acd85b2d883ff7cffc7f",
   "create_timestamp": 1790226070061,
-  "update_timestamp": 1792902158140
+  "update_timestamp": 1792902158140,
+  "official": true
 }

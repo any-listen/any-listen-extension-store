@@ -19,7 +19,8 @@
       "target_engine": "1.3.0",
       "sha256": "5eb355e46a89b92ef1d44ecd42ab427c3665251d9b9e43f1ed7fb75f8636fb3e",
       "create_timestamp": 1779105422434,
-      "update_timestamp": 1795840609839
+      "update_timestamp": 1795840609839,
+      "official": true
     },
     {
       "id": "lx-api-source-loader",
@@ -41,7 +42,8 @@
       "download_url": "https://github.com/any-listen/any-listen-extension-lx-api-source-loader/releases/download/v0.1.7/lx-api-source-loader_v0.1.7.alix",
       "sha256": "c4bd2f58a63e8774ed329e1bec75cae45bbc3ac37dede40d73cece66dd862377",
       "create_timestamp": 1779105476032,
-      "update_timestamp": 1788180567491
+      "update_timestamp": 1788180567491,
+      "official": true
     },
     {
       "id": "gdstudio",
@@ -64,7 +66,8 @@
       "download_url": "https://github.com/Morpheus799/gdstudio-repo/releases/download/v0.4.4/gdstudio_v0.4.4.alix",
       "sha256": "941bc895899e7eee94ec3e6005188908d41efc4c9eafd5b037ac6a7da1abab49",
       "create_timestamp": 1779157505854,
-      "update_timestamp": 1794213894808
+      "update_timestamp": 1794213894808,
+      "official": false
     },
     {
       "id": "lx-list-transform",
@@ -82,7 +85,8 @@
       "download_url": "https://github.com/any-listen/any-listen-extension-lx-list-transform/releases/download/v0.1.3/lx-list-transform_v0.1.3.alix",
       "sha256": "e276b086d1fc847e8bf3985e502c99c2f6a17b516ec0acd85b2d883ff7cffc7f",
       "create_timestamp": 1790226070061,
-      "update_timestamp": 1792902158140
+      "update_timestamp": 1792902158140,
+      "official": true
     }
   ]
 }

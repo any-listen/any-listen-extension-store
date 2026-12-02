@@ -116,5 +116,6 @@
   "download_url": "https://github.com/any-listen/any-listen-extension-lx-api-source-loader/releases/download/v0.1.7/lx-api-source-loader_v0.1.7.alix",
   "sha256": "c4bd2f58a63e8774ed329e1bec75cae45bbc3ac37dede40d73cece66dd862377",
   "create_timestamp": 1779105476032,
-  "update_timestamp": 1788180567491
+  "update_timestamp": 1788180567491,
+  "official": true
 }

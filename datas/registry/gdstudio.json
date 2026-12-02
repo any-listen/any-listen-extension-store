@@ -223,5 +223,6 @@
   "download_url": "https://github.com/Morpheus799/gdstudio-repo/releases/download/v0.4.4/gdstudio_v0.4.4.alix",
   "sha256": "941bc895899e7eee94ec3e6005188908d41efc4c9eafd5b037ac6a7da1abab49",
   "create_timestamp": 1779157505854,
-  "update_timestamp": 1794213894808
+  "update_timestamp": 1794213894808,
+  "official": false
 }

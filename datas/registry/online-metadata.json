@@ -97,5 +97,6 @@
   "download_url": "https://github.com/any-listen/any-listen-extension-online-metadata/releases/download/v0.4.11/online-metadata_v0.4.11.alix",
   "sha256": "5eb355e46a89b92ef1d44ecd42ab427c3665251d9b9e43f1ed7fb75f8636fb3e",
   "create_timestamp": 1779105422434,
-  "update_timestamp": 1795840609839
+  "update_timestamp": 1795840609839,
+  "official": true
 }

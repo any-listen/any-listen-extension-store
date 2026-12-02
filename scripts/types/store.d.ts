@@ -20,6 +20,7 @@ declare global {
         icon: Extension.Manifest['icon']
         target_engine: Extension.Manifest['target_engine']
         sha256: string
+        official: boolean
         download_url: string
         update_timestamp: number
         create_timestamp: number
@@ -46,6 +47,15 @@ declare global {
         id: string
         version_info_url?: string
         package_name?: string
+      }
+
+      interface TrustFile {
+        data: {
+          // version: number
+          time: string
+          official: string[]
+        }
+        // signature: string
       }
     }
   }

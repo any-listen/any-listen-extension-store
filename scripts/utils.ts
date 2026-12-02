@@ -1,10 +1,30 @@
 import { randomUUID, createVerify, createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
-import type { TarOptionsWithAliases } from 'tar'
 import { request, interceptors, getGlobalDispatcher, setGlobalDispatcher } from 'undici'
+import trustData from '../src/trust.json' with { type: 'json' }
+import type { x } from 'tar'
 
 export const dataDir = path.join(import.meta.dirname, '../datas')
+
+const trustFilePath = path.join(dataDir, 'trust.json')
+const trustList = Object.values(trustData.official)
+export const isOfficial = (publicKey: string) => !!publicKey && trustList.includes(publicKey)
+
+export const updateTrustFile = async () => {
+  const trustFile: AnyListen.Store.TrustFile = {
+    data: {
+      // version: trustData.version,
+      time: new Date().toISOString(),
+      official: Object.values(trustData.official),
+    },
+    // signature: '',
+  }
+  const oldTrustFile = JSON.parse(await fs.promises.readFile(trustFilePath, 'utf-8')) as AnyListen.Store.TrustFile
+  if (JSON.stringify(oldTrustFile.data.official) == JSON.stringify(trustFile.data.official)) return
+  // trustFile.signature = createHash('sha256').update(JSON.stringify(trustFile.data)).digest('hex')
+  fs.writeFileSync(trustFilePath, JSON.stringify(trustFile, null, 2))
+}
 
 const defaultOptions = {
   timeout: 15000,
@@ -626,6 +646,7 @@ const parseExtension = async (
       grant: manifest.grant,
       contributes: manifest.contributes,
       readme: manifest.readme,
+      official: isOfficial(pubKey),
       main: manifest.main,
       publicKey: pubKey,
     } satisfies AnyListen.Extension.Manifest,
@@ -633,12 +654,12 @@ const parseExtension = async (
   ] as const
 }
 
-const unpack = async (filePath: string, dist: string, opts: TarOptionsWithAliases = {}) => {
+const unpack = async (filePath: string, dist: string, opts?: Parameters<typeof x>[0]) => {
   const { x } = await import('tar')
   return x({
     file: filePath,
     C: dist,
-    ...opts,
+    ...(opts ?? {}),
   })
 }
 

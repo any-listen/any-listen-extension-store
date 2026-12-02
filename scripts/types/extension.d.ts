@@ -121,6 +121,7 @@ declare global {
         publicKey: string
         grant?: Grant[]
         readme?: string
+        official: boolean
         contributes?: {
           resource?: Array<{
             id: string

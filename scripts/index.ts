@@ -1,14 +1,18 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { dataDir, checkDownloadUrl, getVersionInfo, parseExtMetadata } from './utils.ts'
+import { dataDir, checkDownloadUrl, getVersionInfo, parseExtMetadata, isOfficial, updateTrustFile } from './utils.ts'
 
 const metaFileName = 'meta.json'
 
 const listPath = path.join(dataDir, 'list.json')
-const list = JSON.parse(fs.readFileSync(listPath, 'utf-8').toString()).all
+const list = (JSON.parse(fs.readFileSync(listPath, 'utf-8').toString()) as AnyListen.Store.ExtensionList).all
+
 const listMap = new Map<string, AnyListen.Store.ExtensionListItem>()
 const i18nMessages: AnyListen.Store.I18nMessages = {}
-for (const ext of list) listMap.set(ext.id, ext)
+for (const ext of list) {
+  ext.official = isOfficial(ext.publicKey)
+  listMap.set(ext.id, ext)
+}
 for (const lang of fs.readdirSync(path.join(import.meta.dirname, '../i18n'))) {
   const langPath = path.join(import.meta.dirname, '../i18n', lang)
   const messages = JSON.parse(fs.readFileSync(langPath, 'utf-8').toString())
@@ -21,7 +25,8 @@ const registryPath = path.join(dataDir, 'registry')
 if (fs.existsSync(registryPath)) {
   for (const name of fs.readdirSync(registryPath)) {
     const filePath = path.join(registryPath, name)
-    const content = JSON.parse(fs.readFileSync(filePath, 'utf-8').toString())
+    const content = JSON.parse(fs.readFileSync(filePath, 'utf-8').toString()) as AnyListen.Store.ExtensionRegistryItem
+    content.official = isOfficial(content.publicKey)
     oldRegistry[content.id] = content
   }
 }
@@ -117,6 +122,7 @@ const buildListItem = (
     sha256,
     create_timestamp,
     update_timestamp,
+    official: isOfficial(ext.publicKey),
   }
 }
 const formatDate = (date: Date) => {
@@ -245,6 +251,7 @@ const run = async () => {
       console.error(`Error writing i18n file for ${lang}:`, err)
     })
   }
+  await updateTrustFile()
 }
 
 run()

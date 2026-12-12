@@ -1,0 +1,225 @@
+{
+  "id": "musicfree-source-loader",
+  "name": "MusicFree Source Loader",
+  "description": "{description}",
+  "icon": "https://raw.githubusercontent.com/any-listen/any-listen-extension-store/main/extensions/musicfree-source-loader/icon.png",
+  "version": "1.2.1",
+  "target_engine": "1.3.1",
+  "author": "Hespruina",
+  "homepage": "https://github.com/Hespruina/any-listen-extension-musicfree-source-loader",
+  "license": "Apache-2.0",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "musicfree",
+    "source"
+  ],
+  "grant": [
+    "internet",
+    "isolate_context"
+  ],
+  "contributes": {
+    "resource": [
+      {
+        "id": "musicfree",
+        "name": "{resource.musicfree}",
+        "resource": [
+          "musicSearch",
+          "musicUrl",
+          "musicLyric"
+        ]
+      }
+    ],
+    "settings": [
+      {
+        "type": "configCheckboxMultiple",
+        "field": "enabledSubscriptions",
+        "name": "{settings.subscriptions}",
+        "description": "{settings.subscriptionsDescription}",
+        "default": [],
+        "enumConfigFiled": "subscriptions",
+        "enumFiled": "id",
+        "enumNameFiled": "name",
+        "enumDescriptionFiled": "fileDesc",
+        "removeable": true,
+        "actionCommands": [
+          "addSubscription",
+          "addLocalSubscription",
+          "updateSubscriptions"
+        ],
+        "actionCommandNames": [
+          "{settings.addSubscription}",
+          "{settings.addLocalSubscription}",
+          "{settings.updateSubscriptions}"
+        ]
+      },
+      {
+        "type": "configCheckboxMultiple",
+        "field": "enabledSubscriptionSources",
+        "name": "{settings.subscribedSources}",
+        "description": "{settings.subscribedSourcesDescription}",
+        "default": [],
+        "enumConfigFiled": "subscribedSources",
+        "enumFiled": "id",
+        "enumNameFiled": "displayName",
+        "enumDescriptionFiled": "fileDesc",
+        "actionCommands": [
+          "checkSources"
+        ],
+        "actionCommandNames": [
+          "{settings.checkSources}"
+        ]
+      },
+      {
+        "type": "configCheckboxMultiple",
+        "field": "enabledPlugins",
+        "name": "{settings.plugins}",
+        "description": "{settings.pluginsDescription}",
+        "default": [],
+        "enumConfigFiled": "standalonePlugins",
+        "enumFiled": "id",
+        "enumNameFiled": "displayName",
+        "enumDescriptionFiled": "fileDesc",
+        "removeable": true,
+        "actionCommands": [
+          "addLocalPlugin",
+          "addRemotePlugin",
+          "checkSources"
+        ],
+        "actionCommandNames": [
+          "{settings.addLocalPlugin}",
+          "{settings.addRemotePlugin}",
+          "{settings.checkSources}"
+        ]
+      },
+      {
+        "type": "boolean",
+        "field": "rotationEnabled",
+        "name": "{settings.rotation}",
+        "description": "{settings.rotationDescription}",
+        "default": false
+      },
+      {
+        "type": "input",
+        "field": "methodTimeout",
+        "name": "{settings.methodTimeout}",
+        "description": "{settings.methodTimeoutDescription}",
+        "textarea": false,
+        "default": "10000"
+      },
+      {
+        "type": "selection",
+        "field": "updateIntervalHours",
+        "name": "{settings.updateInterval}",
+        "description": "{settings.updateIntervalDescription}",
+        "default": "0",
+        "enum": [
+          "0",
+          "6",
+          "12",
+          "24",
+          "168"
+        ],
+        "enumName": [
+          "{settings.updateIntervalOff}",
+          "{settings.updateInterval6h}",
+          "{settings.updateInterval12h}",
+          "{settings.updateInterval24h}",
+          "{settings.updateInterval7d}"
+        ]
+      },
+      {
+        "type": "input",
+        "field": "probeQuery",
+        "name": "{settings.probeQuery}",
+        "description": "{settings.probeQueryDescription}",
+        "textarea": false,
+        "default": "周杰伦"
+      },
+      {
+        "type": "boolean",
+        "field": "enabledCache",
+        "name": "{settings.enabledCache}",
+        "description": "{settings.enabledCacheDescription}",
+        "default": false
+      },
+      {
+        "type": "boolean",
+        "field": "allowPrivateNetwork",
+        "name": "{settings.allowPrivateNetwork}",
+        "description": "{settings.allowPrivateNetworkDescription}",
+        "default": false
+      }
+    ],
+    "commands": [
+      {
+        "command": "addLocalPlugin",
+        "name": "{command.addLocalPluginName}",
+        "description": "{command.addLocalPluginDescription}",
+        "hidden": false
+      },
+      {
+        "command": "addRemotePlugin",
+        "name": "{command.addRemotePluginName}",
+        "description": "{command.addRemotePluginDescription}",
+        "hidden": false
+      },
+      {
+        "command": "addSubscription",
+        "name": "{command.addSubscriptionName}",
+        "description": "{command.addSubscriptionDescription}",
+        "hidden": false
+      },
+      {
+        "command": "addLocalSubscription",
+        "name": "{command.addLocalSubscriptionName}",
+        "description": "{command.addLocalSubscriptionDescription}",
+        "hidden": false
+      },
+      {
+        "command": "updateSubscriptions",
+        "name": "{command.updateSubscriptionsName}",
+        "description": "{command.updateSubscriptionsDescription}",
+        "hidden": false
+      },
+      {
+        "command": "updateSubscription",
+        "name": "{command.updateSubscriptionName}",
+        "description": "{command.updateSubscriptionDescription}",
+        "hidden": false
+      },
+      {
+        "command": "removeSubscription",
+        "name": "{command.removeSubscriptionName}",
+        "description": "{command.removeSubscriptionDescription}",
+        "hidden": false
+      },
+      {
+        "command": "checkSources",
+        "name": "{command.checkSourcesName}",
+        "description": "{command.checkSourcesDescription}",
+        "hidden": false
+      },
+      {
+        "command": "removePlugin",
+        "name": "{command.removePluginName}",
+        "description": "{command.removePluginDescription}",
+        "hidden": false
+      },
+      {
+        "command": "pluginStatus",
+        "name": "{command.pluginStatusName}",
+        "description": "{command.pluginStatusDescription}",
+        "hidden": false
+      }
+    ]
+  },
+  "official": false,
+  "main": "main.js",
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5osJAGBKgnylh8oXKV+X2yBxh2BWXl3fXMao/VERwTf7Ji+H+B9PuCC9XIOlM25ZLo7JnZYGQTyWAMJCvKx+grM+vfV89+tKI+Y0CwvTmiix2G5jjcFIyfaxP/ioTGMvmw9ifRf0T+7rAUgE5Thq0dBg86lSMM3o9/rz95on680IPGRH+Ni/PYmC8qM8yvUhwmJLQ3pD0fzjsDtz5nSeUaWa7OpKNrjyQEl+0ELFdUVpgvm1k+ZTJBXGaHgL+Ds9TDoPBPv5Tzwoj+3QkFqgBN7mKLjG8JiyOFLY0ONUej1x+f/Ps/IFivLDLxkRlP3Ux1sAK2hN0Oi65ZWVWIGMwIDAQAB",
+  "download_url": "https://github.com/Hespruina/any-listen-extension-musicfree-source-loader/releases/download/v1.2.1/musicfree-source-loader_v1.2.1.alix",
+  "sha256": "a2067426635c1d854a44dde57a8db15999560af949e4ba68036ad4ad46c67ecf",
+  "create_timestamp": 1797064228000,
+  "update_timestamp": 1797064228000
+}

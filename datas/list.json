@@ -4,7 +4,7 @@
       "id": "online-metadata",
       "name": "Online Metadata",
       "description": "{description}",
-      "version": "0.4.12",
+      "version": "0.4.13",
       "author": "",
       "grant": [
         "internet"
@@ -15,11 +15,11 @@
       "homepage": "https://github.com/any-listen/any-listen-extension-online-metadata#readme",
       "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0rggENU2JbXgYGoQBIyqlBJP76mgMKh85gRIUsAwoq/Oj7qEoKYX9jqtnRgAwEPIV7aLMQxGryfm9fGlohDcUPtcF6za5l6L9Szd+0McOCxZSY98/pPFdTYnBHRHPrHHYqzqs4y5wPqpFFNrt2z312YS4xy3SYHkooNPxL0OscxejeG9KtmXQmMdejm2MxOIuItlqGHpdwInlvY8Wm/gOMvBmPVffsMaNB412xSZA25D3gRNZRO6O28+S2pXRdSbmFX6DLWQ/xRDJW1QnfbtjbAJ7Xo1X1anS/NEKRpZqHidjjWI43rL/LhcIAt45a1MkxpBEO+1yCivaNCFE5jyQwIDAQAB",
       "icon": "https://raw.githubusercontent.com/any-listen/any-listen-extension-store/main/extensions/online-metadata/icon.png",
-      "download_url": "https://github.com/any-listen/any-listen-extension-online-metadata/releases/download/v0.4.12/online-metadata_v0.4.12.alix",
+      "download_url": "https://github.com/any-listen/any-listen-extension-online-metadata/releases/download/v0.4.13/online-metadata_v0.4.13.alix",
       "target_engine": "1.3.0",
-      "sha256": "e6e9f6424d709b70b1a5749e4aa207bf758981015c5b1f76b97f3ba632a61619",
+      "sha256": "dcd7f0025f6f4f733c0faef0c978742ad444e7714d50879376f57cc5d4e8fb7c",
       "create_timestamp": 1779105422434,
-      "update_timestamp": 1796221697081,
+      "update_timestamp": 1797059169117,
       "official": true
     },
     {
@@ -87,6 +87,34 @@
       "create_timestamp": 1790226070061,
       "update_timestamp": 1796301054864,
       "official": true
+    },
+    {
+      "id": "musicfree-source-loader",
+      "name": "MusicFree Source Loader",
+      "description": "{description}",
+      "version": "1.2.1",
+      "author": "Hespruina",
+      "grant": [
+        "internet",
+        "isolate_context"
+      ],
+      "license": "Apache-2.0",
+      "target_engine": "1.3.1",
+      "categories": [
+        "music"
+      ],
+      "tags": [
+        "musicfree",
+        "source"
+      ],
+      "homepage": "https://github.com/Hespruina/any-listen-extension-musicfree-source-loader",
+      "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5osJAGBKgnylh8oXKV+X2yBxh2BWXl3fXMao/VERwTf7Ji+H+B9PuCC9XIOlM25ZLo7JnZYGQTyWAMJCvKx+grM+vfV89+tKI+Y0CwvTmiix2G5jjcFIyfaxP/ioTGMvmw9ifRf0T+7rAUgE5Thq0dBg86lSMM3o9/rz95on680IPGRH+Ni/PYmC8qM8yvUhwmJLQ3pD0fzjsDtz5nSeUaWa7OpKNrjyQEl+0ELFdUVpgvm1k+ZTJBXGaHgL+Ds9TDoPBPv5Tzwoj+3QkFqgBN7mKLjG8JiyOFLY0ONUej1x+f/Ps/IFivLDLxkRlP3Ux1sAK2hN0Oi65ZWVWIGMwIDAQAB",
+      "icon": "https://raw.githubusercontent.com/any-listen/any-listen-extension-store/main/extensions/musicfree-source-loader/icon.png",
+      "download_url": "https://github.com/Hespruina/any-listen-extension-musicfree-source-loader/releases/download/v1.2.1/musicfree-source-loader_v1.2.1.alix",
+      "sha256": "a2067426635c1d854a44dde57a8db15999560af949e4ba68036ad4ad46c67ecf",
+      "create_timestamp": 1797064228000,
+      "update_timestamp": 1797064228000,
+      "official": false
     }
   ]
 }

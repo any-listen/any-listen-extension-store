@@ -92,7 +92,7 @@
       "id": "musicfree-source-loader",
       "name": "MusicFree Source Loader",
       "description": "{description}",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Hespruina",
       "grant": [
         "internet",
@@ -110,10 +110,10 @@
       "homepage": "https://github.com/Hespruina/any-listen-extension-musicfree-source-loader",
       "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5osJAGBKgnylh8oXKV+X2yBxh2BWXl3fXMao/VERwTf7Ji+H+B9PuCC9XIOlM25ZLo7JnZYGQTyWAMJCvKx+grM+vfV89+tKI+Y0CwvTmiix2G5jjcFIyfaxP/ioTGMvmw9ifRf0T+7rAUgE5Thq0dBg86lSMM3o9/rz95on680IPGRH+Ni/PYmC8qM8yvUhwmJLQ3pD0fzjsDtz5nSeUaWa7OpKNrjyQEl+0ELFdUVpgvm1k+ZTJBXGaHgL+Ds9TDoPBPv5Tzwoj+3QkFqgBN7mKLjG8JiyOFLY0ONUej1x+f/Ps/IFivLDLxkRlP3Ux1sAK2hN0Oi65ZWVWIGMwIDAQAB",
       "icon": "https://raw.githubusercontent.com/any-listen/any-listen-extension-store/main/extensions/musicfree-source-loader/icon.png",
-      "download_url": "https://github.com/Hespruina/any-listen-extension-musicfree-source-loader/releases/download/v1.2.1/musicfree-source-loader_v1.2.1.alix",
-      "sha256": "a2067426635c1d854a44dde57a8db15999560af949e4ba68036ad4ad46c67ecf",
+      "download_url": "https://github.com/Hespruina/any-listen-extension-musicfree-source-loader/releases/download/v1.2.2/musicfree-source-loader_v1.2.2.alix",
+      "sha256": "2593067e78b21fbe7060241916b9a28643078cec87314f0341c4e6a403eca373",
       "create_timestamp": 1797064228000,
-      "update_timestamp": 1797064228000,
+      "update_timestamp": 1797137613000,
       "official": false
     }
   ]

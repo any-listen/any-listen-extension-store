@@ -4,7 +4,7 @@
       "id": "online-metadata",
       "name": "Online Metadata",
       "description": "{description}",
-      "version": "0.4.13",
+      "version": "0.4.14",
       "author": "",
       "grant": [
         "internet"
@@ -15,18 +15,18 @@
       "homepage": "https://github.com/any-listen/any-listen-extension-online-metadata#readme",
       "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0rggENU2JbXgYGoQBIyqlBJP76mgMKh85gRIUsAwoq/Oj7qEoKYX9jqtnRgAwEPIV7aLMQxGryfm9fGlohDcUPtcF6za5l6L9Szd+0McOCxZSY98/pPFdTYnBHRHPrHHYqzqs4y5wPqpFFNrt2z312YS4xy3SYHkooNPxL0OscxejeG9KtmXQmMdejm2MxOIuItlqGHpdwInlvY8Wm/gOMvBmPVffsMaNB412xSZA25D3gRNZRO6O28+S2pXRdSbmFX6DLWQ/xRDJW1QnfbtjbAJ7Xo1X1anS/NEKRpZqHidjjWI43rL/LhcIAt45a1MkxpBEO+1yCivaNCFE5jyQwIDAQAB",
       "icon": "https://raw.githubusercontent.com/any-listen/any-listen-extension-store/main/extensions/online-metadata/icon.png",
-      "download_url": "https://github.com/any-listen/any-listen-extension-online-metadata/releases/download/v0.4.13/online-metadata_v0.4.13.alix",
-      "target_engine": "1.3.0",
-      "sha256": "dcd7f0025f6f4f733c0faef0c978742ad444e7714d50879376f57cc5d4e8fb7c",
+      "download_url": "https://github.com/any-listen/any-listen-extension-online-metadata/releases/download/v0.4.14/online-metadata_v0.4.14.alix",
+      "target_engine": "1.5.1",
+      "sha256": "18277a2049854e7c661baa5541a8d133b9c659930c1f69b84b7d6daffe346d2b",
       "create_timestamp": 1779105422434,
-      "update_timestamp": 1797059169117,
+      "update_timestamp": 1798290926469,
       "official": true
     },
     {
       "id": "lx-api-source-loader",
       "name": "LX Music API Source Loader",
       "description": "{description}",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "author": "",
       "grant": [
         "internet",
@@ -39,10 +39,10 @@
       "homepage": "https://github.com/any-listen/any-listen-extension-lx-api-source-loader#readme",
       "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs03Kki8AzLwzAIkQBP5Lpo7E5WZz8C79kpwTUS34lor2anCj1s+FWV/jMH4X29S0oK9vAv718SQ1z8bQiEWcd/XuXq/9x06o8GejP6nV9njCwVNXE8pC2/+JXYwt355aCViUgnVWRih+nQlLQ2DvP0Vot9R5fbQCbPItKc0DEsyoORl3TCg1BM6ZZVvBRrrWwIKESHBXm/Cj9hxjZAX0KiiyA1RzamFaIzyRdR1BdHF7QlhDIyy0IspchWtIiF8GTmXaYxEkJCGTwNca/2JJMn3zO3tMnTzUwfZtx4zpz66z+8kQhY6AjAPmW1kVevmo+DZFmCFbzOu/DWNEMXDVTQIDAQAB",
       "icon": "https://raw.githubusercontent.com/any-listen/any-listen-extension-store/main/extensions/lx-api-source-loader/icon.png",
-      "download_url": "https://github.com/any-listen/any-listen-extension-lx-api-source-loader/releases/download/v0.1.7/lx-api-source-loader_v0.1.7.alix",
-      "sha256": "c4bd2f58a63e8774ed329e1bec75cae45bbc3ac37dede40d73cece66dd862377",
+      "download_url": "https://github.com/any-listen/any-listen-extension-lx-api-source-loader/releases/download/v0.1.8/lx-api-source-loader_v0.1.8.alix",
+      "sha256": "c65c531ce256b24e3e4e0448b5f4655f3681fa6e8a35776b58898062e1b904f6",
       "create_timestamp": 1779105476032,
-      "update_timestamp": 1788180567491,
+      "update_timestamp": 1798291196463,
       "official": true
     },
     {
